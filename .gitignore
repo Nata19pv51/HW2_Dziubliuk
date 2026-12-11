@@ -1,0 +1,6 @@
+plan_execute_env/
+__pycache__/
+agent_state.db
+agent_state.db-wal
+agent_state.db-shm
+chroma_db/
